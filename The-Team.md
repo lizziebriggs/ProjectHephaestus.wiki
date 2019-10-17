@@ -1,11 +1,16 @@
-Meet the team behind Project Hephaestus!
+# Meet the team behind Project Hephaestus!
 
-Clement Smith – Creative Director.
+### Clement Smith – Creative Director
+{Role description here}
 
-Jack Denne – Lead Designer
+### Jack Denne – Lead Designer
+{Role description here}
 
-Lizzie Briggs – Technical Director
+### Lizzie Briggs – Technical Director
+Lizzie is in charge of communicating with the Creative Director and Art Director, ensuring the Lead Engineer is informed with all designs and concepts wanted to be developed, and then will then feed back to the Creative and Art Directors after the Lead Engineer has assessed their ideas. Lizzie is also responsible for engineering and developing parts of the artefact, as well as approving work done by the Lead Engineer.
 
-Ian Barrow – Lead Engineer. Ian is in charge of assessing technology and suitability for the project. He has assessed the best software, programming language and feature designs suitable to create the artefact. Focusing on the engineering of mechanics, Ian has looked into the best methods to create the desired features passed down from the design teams, and reports back on suitability and feasibility of desired mechanics.
+### Ian Barrow – Lead Engineer
+Ian is in charge of assessing technology and suitability for the project. He has assessed the best software, programming language and feature designs suitable to create the artefact. Focusing on the engineering of mechanics, Ian has looked into the best methods to create the desired features passed down from the design teams, and reports back on suitability and feasibility of desired mechanics.
 
-Alex Southall – Art Director
+### Alex Southall – Art Director
+{Role description here}
