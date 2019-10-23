@@ -10,12 +10,12 @@ To ensure our game is historically accurate, each of our team members took on sp
 
 ### Iron Age
 * The beginning and end varied vastly geographically
-* * Ancient Near East: 1200 BC – 550 BC
-* * Central Europe: 800 BC – 50 BC
-* * Great Britain: 800 BC – 100 AD
-* * Northern Europe: 500 BC – 800 AD
-* * South Asia: 1200 BC – 200 BC
-* * East Asia: 500 BC – 300 AD
+  * Ancient Near East: 1200 BC – 550 BC
+  * Central Europe: 800 BC – 50 BC
+  * Great Britain: 800 BC – 100 AD
+  * Northern Europe: 500 BC – 800 AD
+  * South Asia: 1200 BC – 200 BC
+  * East Asia: 500 BC – 300 AD
 * The discovery of smelting meant the introduction of iron and soon steel as a primary weapon and tool making material
 
 ### Medieval Period
