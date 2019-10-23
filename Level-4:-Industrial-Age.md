@@ -1,3 +1,6 @@
+# Level 4
+
+## France
 The Industrial Age was a key era in the advancement of civilisation, being the time of innovation in new manufacturing processes through the introduction of machinery into factories, beginning notably in Great Britain around the 18th century. This development was a major toll on vocations such as smithing, as they relied mostly on the handiwork of trained humans, who could now be replaced by machines which can work with greater power and speed. Although the profession of smithing did begin to lose prominence due to this advancement, some types of smiths still retained their profession.
 
 Most notable is silversmithing in France – due to silver having more than just utilitarian purposes, such as jewellery and household ornaments, the ownership of silver was viewed as a sign of wealth and status. Training to become a master silversmith took rigorous training, taking up to eleven years: eight years spent as an apprentice, 2-3 years as a journey, followed by a final trial (“masterpiece”), that if passed meant the obtainment of master status. The French are known also to have the highest standard of silver, using 958 parts of out 1000.
