@@ -1,7 +1,7 @@
 # Meet the team behind Project Hephaestus!
 
 ### Clement Smith – Creative Director
-{Role description here}
+Clement is in charge of communicating everything to do with design too the technique director and the art director. He will also need to bring all of the concerns or feedback from the other directors too the lead designer, this is so the right adjustments can be made. Clement is also responsible for designing the User Interfaces with the lead designer and has the responsibility for the sounds within the game.    
 
 ### Jack Denne – Lead Designer
 {Role description here}
