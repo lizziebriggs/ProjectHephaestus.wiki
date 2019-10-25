@@ -1,4 +1,4 @@
-# Our Research
+# Research Overview
 
 To ensure our game is historically accurate, each of our team members took on specific periods, locations and types of Smiths to research which contributed to the level design of the artefact. Here is a summary of the research we conducted.
 
