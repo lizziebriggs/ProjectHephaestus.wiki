@@ -1,0 +1,37 @@
+# Minutes
+_Unless specified, all contributions were made by all Team Members._
+
+## Week 1
+* Brainstormed artefact ideas
+* Narrowed down to 1 final idea
+  * Blacksmith VR serious game
+* Discussed platform to release from
+* Discussed target audience
+* Assigned team member roles
+
+## Week 2
+* Used Lateral Thinking brainstorming to come up with additional mechanic ideas
+* Finalised concept and mechanics to implement into the game
+* Set up GitHub repository
+* Technical Director and Lead Engineer began testing VR using Unreal Engine
+
+## Week 3
+* Set up Trello
+* Began GitHub Wiki
+* Assigned levels to team members to research
+* Created game design document
+* Art Director designed concept layout for levels and material designs
+* Technical Director and Lead Engineer did further testing of VR using Unreal Engine
+
+## Week 4
+* Tested using VR to look at different methods of UI
+* Creative Director and Lead Designer tested Unreal
+* Creative Director did storyboards for UI
+* Designed interactive UI
+* Technical Director and Lead Engineer did even further testing of VR using Unreal Engine
+
+## Week 5
+* Decided to use Unity instead of Unreal
+  * Unreal deemed unsuitable for all team members current abilities by Technical Director
+* Created Gantt chart
+* Create list concept requirements
