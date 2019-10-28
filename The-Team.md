@@ -13,4 +13,4 @@ Lizzie is in charge of communicating with the Creative Director and Art Director
 Ian is in charge of assessing technology and suitability for the project. He has assessed the best software, programming language and feature designs suitable to create the artefact. Focusing on the engineering of mechanics, Ian has looked into the best methods to create the desired features passed down from the design teams, and reports back on suitability and feasibility of desired mechanics.
 
 ### Alex Southall – Art Director
-{Role description here}
+Alex is the art director for Project Hephaestus. He will make sure the artstyle fits the target audience and create concept art to show what the game should aim to look like for the rest of the team, he will also design and oversee the assets created for the game to make sure they fit with the feel of the rest of the game. He will communicate with the Creative and technical Director as well to make sure the look of the game fits with the mechanics and overall design.
