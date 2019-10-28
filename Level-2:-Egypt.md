@@ -1,7 +1,7 @@
 # Level 2
 
 ## Egypt
-Egyptians valued their jewellery very highly, therefore I believe goldsmithing is the best fit for the Egyptian level, as it can be tied to history and culture of the Egyptians, they adorned their jewellery with valued stones, the most valuable stones were Lapis Lazuli Obsidian, garnet, rock crystal and carnelian, pearls and emeralds were the more common stones
+Egyptians valued their jewellery very highly, therefore goldsmithing is the best fit for the Egyptian level, as it can be tied to history and culture of the Egyptians, they adorned their jewellery with valued stones, the most valuable stones were Lapis Lazuli Obsidian, garnet, rock crystal and carnelian, pearls and emeralds were the more common stones
 
 Iron Meteor necklace
 The Egyptians found iron from meteorites, an example of this are 9 beads, these 9 beads were strung together into a necklace, this was done by hammering the iron into thin sheets, then rolled into tubes, this is one of the few examples of jewellery making using iron.
