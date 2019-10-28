@@ -16,4 +16,4 @@ These were funeral amulets in the form of scarabs, they were shaped like hearts,
 
 Bead Necklaces
  
-Made of semi-precious stones and glass, these were often had amulets attached to them.
+Made of semi-precious stones and glass, these often had amulets attached to them.
