@@ -10,7 +10,7 @@ Smelting process: A clay vessel about 1.1m tall and 3m long and 1.1m wide is con
 Forging:
 Three types of steel are chosen for the blade, a very low carbon steel called hocho-tetsu is used for the core of the blade (called a shingane). The high carbon steel(tamahagane) and the remelted pig iron (cast iron/nabe-gane) are then combned to form the outer skin of the blade (kawagane) 
 The making of the swords is done by a process called folding the steel. This is a process where the swords are made by repeatedly heating, hammering and folding the metal. The high carbon steel and higher carbon cast iron are then forged into alternating layers. The cast-iron is heated, quenched in water and then is broken into smaller pieces to help free it from the slag. The steel is then forged into a single plate, and the pieces of cast iron are piled on top, and the whole thing is forge-welded into a single billet, which is called the age-kitae process. The billet is then elongated, cut, folded and forge welded again. This process (called shitae-kitae) is repeated from 8-16 times.
-
+![](https://en.wikipedia.org/wiki/Japanese_swordsmithing#/media/File:Katana_anatomi.png)
 Assembly:
 The most basic assembly type, commonly used for katanas use the Maru assembly type, where the entire sword is composed of a single steel. However, due to the only using one steel, the sword can be quite fragile. 
 A different assembly type known as the Kobuse assembly type, which is made using two steels, Hagane (edge steel) and shingane (core steel). Honsanmai and Shihozume types add a third steel, called kawagane (skin steel). 
