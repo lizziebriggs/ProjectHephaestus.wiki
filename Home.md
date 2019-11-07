@@ -9,3 +9,8 @@ Virtual Reality will be used to create an in depth interaction with the world, a
 Items will receive levels of Quality, offering higher rewards when made correctly, but also can be recycled and started again at a penalty to resources.
 
 Historical accuracy will be important to represent what was available and create progression through development of new technologies and techniques. Unique techniques will be recreated to teach users how different areas developed these trade skills and contributed to their civilisations.
+
+###Target Audience
+Main Audience: Teenagers in Education (13-19)
+Secondary Audience: VR Users with Historical interests
+Tertiary Audience: Museum experiences
