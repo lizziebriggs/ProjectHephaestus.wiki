@@ -35,3 +35,9 @@ _Unless specified, all contributions were made by all Team Members._
   * Unreal deemed unsuitable for all team members current abilities by Technical Director
 * Created Gantt chart
 * Create list concept requirements
+
+## Week 6
+*Switched from Unreal to Unity and created a project based on Technical Director's decision
+*Used resources to develop player movement and test hand mechanics
+*Art Director created a White Box room for a test level
+*Gathered user feedback for the movement to test motion sickness
