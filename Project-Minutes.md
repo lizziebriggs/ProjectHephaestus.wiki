@@ -41,3 +41,9 @@ _Unless specified, all contributions were made by all Team Members._
 *Used resources to develop player movement and test hand mechanics
 *Art Director created a White Box room for a test level
 *Gathered user feedback for the movement to test motion sickness
+
+## Week 7
+* Technical Director and Programming Lead implemented improved movement and object grabbing based on user feedback. Also tested basic Gauge activation mechanic which needs to be refined in behaviour ready for prototype.
+* Art Director added Target Audience, Art research and Art style, and design sections to GDD.
+* Lead Designer added Colour palette section to GDD.
+* Creative Director added level research, UI Design and Map Blueprints sections to GDD.
