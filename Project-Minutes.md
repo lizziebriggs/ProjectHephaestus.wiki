@@ -47,3 +47,7 @@ _Unless specified, all contributions were made by all Team Members._
 * Art Director added Target Audience, Art research and Art style, and design sections to GDD.
 * Lead Designer added Colour palette section to GDD.
 * Creative Director added level research, UI Design and Map Blueprints sections to GDD.
+
+## Week 8
+* All members of the team have been focusing on the individual report, specifically the heuristics was started. 
+* Art Director added concept art for the first stage.  
