@@ -10,7 +10,7 @@ Items will receive levels of Quality, offering higher rewards when made correctl
 
 Historical accuracy will be important to represent what was available and create progression through development of new technologies and techniques. Unique techniques will be recreated to teach users how different areas developed these trade skills and contributed to their civilisations.
 
-###Target Audience
-Main Audience: Teenagers in Education (13-19)
-Secondary Audience: VR Users with Historical interests
-Tertiary Audience: Museum experiences
+### Target Audience
+* Main Audience: Teenagers in Education (13-19)
+* Secondary Audience: VR Users with Historical interests
+* Tertiary Audience: Museum experiences
