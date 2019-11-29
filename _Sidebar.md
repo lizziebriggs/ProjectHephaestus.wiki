@@ -1,5 +1,5 @@
 ## About
-* [Project Hephaestus](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Hephaestus)
+* [Project Hephaestus](https://github.com/librasaur/ProjectHephaestus/wiki)
   * [The Team](https://github.com/librasaur/ProjectHephaestus/wiki/The-Team)
   * [Project Minutes](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Minutes)
 ## Concepts
