@@ -1,7 +1,7 @@
 ## About
 * [Project Hephaestus](https://github.com/librasaur/ProjectHephaestus/wiki)
-  * [The Team](https://github.com/librasaur/ProjectHephaestus/wiki/The-Team)
-  * [Project Minutes](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Minutes)
+* [The Team](https://github.com/librasaur/ProjectHephaestus/wiki/The-Team)
+* [Project Minutes](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Minutes)
 ## Planning
 * [Research Overview](https://github.com/librasaur/ProjectHephaestus/wiki/Research-Overview)
   * [Level 1: Bronze Age](https://github.com/librasaur/ProjectHephaestus/wiki/Level-1:--Bronze-Age)
@@ -11,9 +11,9 @@
   * [Level 5: Modern Age](https://github.com/librasaur/ProjectHephaestus/wiki/Level-5:-Modern-Age)
   * [Technology](https://github.com/librasaur/ProjectHephaestus/wiki/Technology)
 * [Concept Requirements](https://github.com/librasaur/ProjectHephaestus/wiki/Concept-Requirements)
-  * [Control Scheme](https://github.com/librasaur/ProjectHephaestus/wiki/Control-Scheme)
-  * [Mechanic Brainstorming](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Brainstorming)
-  * [Mechanic Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Designs)
+* [Control Scheme](https://github.com/librasaur/ProjectHephaestus/wiki/Control-Scheme)
+* [Mechanic Brainstorming](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Brainstorming)
+* [Mechanic Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Designs)
 * [Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Prototype)
 ## Production
 * [Map Blueprints and Layout](https://github.com/librasaur/ProjectHephaestus/wiki/Map-Blueprints-and-Layout)
