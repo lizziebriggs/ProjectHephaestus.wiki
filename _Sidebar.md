@@ -1,3 +1,4 @@
+![Hammer](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Hammer.JPG)
 ## About
 * [Project Hephaestus](https://github.com/librasaur/ProjectHephaestus/wiki)
 * [The Team](https://github.com/librasaur/ProjectHephaestus/wiki/The-Team)
@@ -28,3 +29,4 @@
 * [Texture Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Texture-Designs)
 * [Particle Effects Design](https://github.com/librasaur/ProjectHephaestus/wiki/Particle-Effects-Design)
 * [Sound Design](https://github.com/librasaur/ProjectHephaestus/wiki/Sound-design)
+![Anvil](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Anvil.JPG)
