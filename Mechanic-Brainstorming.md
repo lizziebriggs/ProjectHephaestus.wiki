@@ -20,34 +20,34 @@ UI Interaction. UI elements will show in the game world. The player can interact
 Mechanic ideas to improve and expand the gameplay.
 Using Lateral Thinking further mechanics were developed to expand the gameplay elements or use the core mechanics in new ways. This also includes alternative settings and focuses for items.
 
-Word: Oranges
-Association: Use tools the blacksmith has made to farm and grow produce.
-Force connection: Sell items to farmers after making them.
+* Word: Oranges
+  * Association: Use tools the blacksmith has made to farm and grow produce.
+  * Force connection: Sell items to farmers after making them.
 
-Word: Alien
-Association: In Egyptian era there are conspiracies to Aliens influencing the pyramids creation.
-Force connection: If you see an Alien spaceship you are abducted to a bonus level. Intended to craft Alien technology at a good quality to be released.
+* Word: Alien
+  * Association: In Egyptian era there are conspiracies to Aliens influencing the pyramids creation.
+  * Force connection: If you see an Alien spaceship you are abducted to a bonus level. Intended to craft Alien technology at a good quality to be released.
 
-Word: Ice Cream
-Association: Sugar, teeth rotting.
-Force connection: Craft dentist tools and items such as braces for Dentist contracts.
+* Word: Ice Cream
+  * Association: Sugar, teeth rotting.
+  * Force connection: Craft dentist tools and items such as braces for Dentist contracts.
 
-Word: Desert
-Association: Snow deserts
-Force connection: Make items and weapons in snow areas that would be used for crafting housing or fishing.
+* Word: Desert
+  * Association: Snow deserts
+  * Force connection: Make items and weapons in snow areas that would be used for crafting housing or fishing.
 
-Word: Puppy
-Association: Dog tags
-Force connection: Craft military dog tags, jerry cans, ammunition & boxes, etc.
+* Word: Puppy
+  * Association: Dog tags
+  * Force connection: Craft military dog tags, jerry cans, ammunition & boxes, etc.
 
-Word: Clocks
-Association: Creating watch components
-Force connection: Make the first watch/clocks. Craft gears and other parts.
+* Word: Clocks
+  * Association: Creating watch components
+  * Force connection: Make the first watch/clocks. Craft gears and other parts.
 
-Word: Stale
-Association: Aging.
-Force connection: Weapons left unattended, or on display, can degrade and become rusty. Will require restoration. Also restoration jobs to fix up items. Will include additional mechanics for cleaning and polishing.
+* Word: Stale
+  * Association: Aging.
+  * Force connection: Weapons left unattended, or on display, can degrade and become rusty. Will require restoration. Also restoration jobs to fix up items. Will include additional mechanics for cleaning and polishing.
 
-Word: Pain
-Association: Metal Piercings
-Force connection: Craft piercing tools and jewellery.
+* Word: Pain
+  * Association: Metal Piercings
+  * Force connection: Craft piercing tools and jewellery.
