@@ -1,5 +1,4 @@
 # Minutes
-_Unless specified, all contributions were made by all Team Members._
 
 ## Week 1
 * Brainstormed artefact ideas
@@ -50,4 +49,12 @@ _Unless specified, all contributions were made by all Team Members._
 
 ## Week 8
 * All members of the team have been focusing on the individual report, specifically the heuristics were started. 
-* Art Director added concept art for the first stage.  
+* Art Director added concept art for the first stage.
+
+## Week 9
+* All members continued work on their individual reports, specifically the SWOT analysis on the comparative market was started and the LESP issues of the game were considered
+* Technical Director and Lead Engineer began designing mechanics
+
+## Week 10
+* All members work further on their individual reports
+* Technical Director and Lead Engineer finalised the prototype and created video to demonstrate the prototype
