@@ -35,3 +35,5 @@ Yellow – #FFFF66<br>
 Bright Yellow – #FFFFCC<br>
 White – #FFFFFF<br>
 Glowing White – #FFFFFF<br>
+
+[Jack Denne]
