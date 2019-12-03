@@ -12,4 +12,6 @@ For these reasons, prototyping of the game will focus on using Unreal Engine. If
 
 # Platform
 The choice to aim for a Virtual Reality platform release was due to the nature of the game. The aim is to create an interactive and educational experience as a Smith throughout history. Due to this, Virtual Reality would be an excellent system to make deeper interactivity with mechanics and create a more immersive experience as a Smith. 
-Virtual Reality platforms can be broken down into two categories, PC powered VR and Standalone VR. Standalone VR is a scalable tether less solution that offers a wireless solution without the need for a PC. This may not be suitable for Project Hephaestus due to the large-scale nature that development will take. PC powered VR uses a PC connection to run the simulated game to the VR headset. This allows for more scalability of the project and a focus for specifications to meet PC requirements. 
+Virtual Reality platforms can be broken down into two categories, PC powered VR and Standalone VR. Standalone VR is a scalable tether less solution that offers a wireless solution without the need for a PC. This may not be suitable for Project Hephaestus due to the large-scale nature that development will take. PC powered VR uses a PC connection to run the simulated game to the VR headset. This allows for more scalability of the project and a focus for specifications to meet PC requirements.
+
+[Ian Barrow]
