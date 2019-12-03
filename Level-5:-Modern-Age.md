@@ -23,3 +23,5 @@ The stock, the stock is made from a sub-contractor who works with wood and he wi
 Subassembly, the Thompson submachine gun has a total of 60 and 70 parts. This is broken down to a team of 5 stations who have their own parts of the guns and this is how the gun is mass produced.
 
 Final assembly, just five workers put the gun together after the subassembly. The parts just snap into place at this stage and everything is screwed together leaving the handle too last just before the gun is polished and this is completed before the quality check.
+
+[Clement Smith]
