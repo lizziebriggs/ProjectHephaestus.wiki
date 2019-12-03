@@ -15,3 +15,5 @@ The most basic assembly type, commonly used for katanas use the Maru assembly ty
 A different assembly type known as the Kobuse assembly type, which is made using two steels, Hagane (edge steel) and shingane (core steel). Honsanmai and Shihozume types add a third steel, called kawagane (skin steel). 
 There are different ways that a sword can be assembled, varying from smith to smith. One method is “drawing out” the edge steel (hammered into a bar), bent into a “U” shaped trough, and the very soft core steel is inserted into the harder piece. They are then forge welded together and hammered into the basic shape of the sword. By the time this process is finished, the two pieces of steel have been fused together, but retain their differences in hardenability. 
 A second way to assemble the blades is by assembling the different pieces into a block, forge weld them together and then draw out the steel (hammer into a bar) so that the correct steel ends up in the desired place.
+
+[Jack Denne]
