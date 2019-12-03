@@ -30,6 +30,8 @@ To ensure our game is historically accurate, each of our team members took on sp
 * 20th – 21st Century
 * The surge of self-sufficiency (e.g. the “Arts and Crafts” movement in Europe) renewed the profession of smithing, with it becoming not just a vocation but also an art-form
 
+[Lizzie Briggs]
+
 ## Types of Smiths
 * **Blacksmith** - is what is usually referred to as “Smith”, working mainly with iron and steel materials. They usually specialise in the forging of horseshoes, but also work in other tools and weapons. Their essential equipment consisted of a forge or furnace as well as an Anvil, Tongs, Hammers, Chisels, and other equipment to cut and shape, flatten or weld into the desired object.
 * **Bladesmith** - mainly specialised in the creation of blades such as knives, swords, daggers, and bladed cutlery.
@@ -43,3 +45,5 @@ To ensure our game is historically accurate, each of our team members took on sp
 * **Tinsmith/Tinner/Tinker** - works with light metals such as tinware.
 * **Weaponsmith** - forges various weapons.
 * **Armourer** - specialises in the creation of plate armour and may also repair weapons.
+
+[Ian Barrow]
