@@ -14,6 +14,7 @@
 * [Concept Requirements](https://github.com/librasaur/ProjectHephaestus/wiki/Concept-Requirements)
 * [Control Scheme](https://github.com/librasaur/ProjectHephaestus/wiki/Control-Scheme)
 * [Mechanic Brainstorming](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Brainstorming)
+* [Feature Set & Mechanics](https://github.com/librasaur/ProjectHephaestus/wiki/Feature-Set-&-Mechanics)
 * [Mechanic Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Designs)
 * [Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Prototype)
 ## Production
