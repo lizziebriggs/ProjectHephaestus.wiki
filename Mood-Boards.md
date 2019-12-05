@@ -1,5 +1,5 @@
 
-### Art style Mood board
+# Art style Mood board
 
 
 ## Stage 1 Environment
