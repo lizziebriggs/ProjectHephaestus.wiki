@@ -5,3 +5,8 @@ N-iX (2018) Unity vs. Unreal: How to Choose the Best Game Engine, Medium. Availa
 Ratushnyi, Y. (2019) Why You Should Give Up on PC VR and Focus on Standalone VR Apps, Visartech. Available at: https://visartech.com/blog/advantages-of-standalone-vr-over-pc-vr/.
 
 SQLEARN (2019) Playing Serious Games with Virtual Reality, The Maritime Executive. Available at: https://www.maritime-executive.com/features/playing-serious-games-with-virtual-reality.
+
+Strange Fire (2017) ‘Craftkeep VR’. Available at: https://uploadvr.com/craft-keep-vr/.
+
+VRVisionGroup (2019) Virtual Reality Development. Available at: https://vrvisiongroup.com/virtual-reality-development/.
+
