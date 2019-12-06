@@ -29,7 +29,6 @@
 * [Colour Palette](https://github.com/librasaur/ProjectHephaestus/wiki/Colour-Palette)
 * [Item Concepts](https://github.com/librasaur/ProjectHephaestus/wiki/Item-Concepts)
 * [Model Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Model-Designs)
-* [Particle Effects Design](https://github.com/librasaur/ProjectHephaestus/wiki/Particle-Effects-Design)
 * [Sound Design](https://github.com/librasaur/ProjectHephaestus/wiki/Sound-design)
 
 ![Anvil](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Anvil.JPG)
