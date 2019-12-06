@@ -56,8 +56,8 @@
 ## Week 9
 * All members continued work on their individual reports, specifically the SWOT analysis on the comparative market was started and the LESP issues of the game were considered
 * Technical Director and Lead Engineer began designing mechanics
-*Art Director added Concept art for stage 3
-*Lead Designer made flow charts  
+* Art Director added Concept art for stage 3
+* Lead Designer made flow charts  
 
 ## Week 10
 * All members work further on their individual reports
