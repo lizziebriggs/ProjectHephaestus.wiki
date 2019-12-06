@@ -4,7 +4,9 @@ Main Colour Palette
 The main colour palette is for the design of the room and tools in the game. The general design of the room will stay the same, so the colours will stay the same as the colours of blacksmith workshops were generally the same.
 
 
-
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Blacksmith%20Colour%201.png)
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Blacksmith%20Colour%202.png)
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Blacksmith%20Colour%203.png)
 
 
 
@@ -35,5 +37,6 @@ Yellow – #FFFF66<br>
 Bright Yellow – #FFFFCC<br>
 White – #FFFFFF<br>
 Glowing White – #FFFFFF<br>
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/HeatChart.png)
 
 [Jack Denne]
