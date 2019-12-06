@@ -7,10 +7,10 @@
 ## Stage 2 Environment
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/Egypt%20Moodboard.png)
 ## Stage 3 Environment
-https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/jap%20moodboard.png
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/jap%20moodboard.png)
 ## Stage 4 Environment
-https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/franceboard.png
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/franceboard.png)
 ## Stage 5 Environment
-https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/americanboard.png
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/americanboard.png)
 
 [Alex Southall]
