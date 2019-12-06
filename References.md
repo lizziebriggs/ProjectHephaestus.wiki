@@ -1,1 +1,4 @@
-(Add any references here)
+Marsh, J. (2014) Advantages of the Unity Game Engine – The Ultimate Tool for Game Development, Udemy. Available at: https://blog.udemy.com/unity-game-engine/.
+N-iX (2018) Unity vs. Unreal: How to Choose the Best Game Engine, Medium. Available at: https://medium.com/@N_iX/unity-vs-unreal-how-to-choose-the-best-game-engine-d3dbb4add73c.
+Ratushnyi, Y. (2019) Why You Should Give Up on PC VR and Focus on Standalone VR Apps, Visartech. Available at: https://visartech.com/blog/advantages-of-standalone-vr-over-pc-vr/.
+SQLEARN (2019) Playing Serious Games with Virtual Reality, The Maritime Executive. Available at: https://www.maritime-executive.com/features/playing-serious-games-with-virtual-reality.
