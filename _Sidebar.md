@@ -28,6 +28,8 @@
 * [Mood Boards](https://github.com/librasaur/ProjectHephaestus/wiki/Mood-Boards)
 * [Colour Palette](https://github.com/librasaur/ProjectHephaestus/wiki/Colour-Palette)
 * [Item Concepts](https://github.com/librasaur/ProjectHephaestus/wiki/Item-Concepts)
+* [Stage Moodboards](https://github.com/librasaur/ProjectHephaestus/wiki/Mood-Boards)
+* [Stage Concept art and Stage Specific item Concept Art](https://github.com/librasaur/ProjectHephaestus/wiki/Concept-Art-for-stages-and-stage-specific-items)
 * [Model Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Model-Designs)
 * [Sound Design](https://github.com/librasaur/ProjectHephaestus/wiki/Sound-design)
 
