@@ -3,4 +3,5 @@
 
 # Hammer Model
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Hammer%20model.png)
+
 [Alex Southall]
