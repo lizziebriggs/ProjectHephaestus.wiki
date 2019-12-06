@@ -4,7 +4,7 @@
 Materials: Traditionally used tamahagane which is produced from Iron sand. Mainly used to make samurai swords such as the Katana.
 
 Steel production. 
-Smelting process: A clay vessel about 1.1m tall and 3m long and 1.1m wide is constructed (Known as a tatara). After the clay is set, it is fired until dry. Then a charcoal fire is started from soft pine charcoal until the smelter reaches the correct temperature (???)
+Smelting process: A clay vessel about 1.1m tall and 3m long and 1.1m wide is constructed (Known as a tatara). After the clay is set, it is fired until dry. Then a charcoal fire is started from soft pine charcoal until the smelter reaches the correct temperature.
 
 Forging:
 Three types of steel are chosen for the blade, a very low carbon steel called hocho-tetsu is used for the core of the blade (called a shingane). The high carbon steel(tamahagane) and the remelted pig iron (cast iron/nabe-gane) are then combned to form the outer skin of the blade (kawagane) 
