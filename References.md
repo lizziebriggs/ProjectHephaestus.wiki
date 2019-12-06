@@ -10,3 +10,5 @@ Strange Fire (2017) ‘Craftkeep VR’. Available at: https://uploadvr.com/craft
 
 VRVisionGroup (2019) Virtual Reality Development. Available at: https://vrvisiongroup.com/virtual-reality-development/.
 
+sstought, (2018), Simplified Colour chart for forging steel [ONLINE]. Available at: https://www.reddit.com/r/Blacksmith/comments/8tjlgi/simplified_colour_chart_for_forging_steel/ [Accessed 7 November 2019].
+
