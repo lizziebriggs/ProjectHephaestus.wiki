@@ -4,6 +4,7 @@
 * [The Team](https://github.com/librasaur/ProjectHephaestus/wiki/The-Team)
 * [Project Minutes](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Minutes)
 ## Planning
+* [Development Planning](https://github.com/librasaur/ProjectHephaestus/wiki/Development-Planning)
 * [Research Overview](https://github.com/librasaur/ProjectHephaestus/wiki/Research-Overview)
   * [Level 1: Bronze Age](https://github.com/librasaur/ProjectHephaestus/wiki/Level-1:--Bronze-Age)
   * [Level 2: Iron Age](https://github.com/librasaur/ProjectHephaestus/wiki/Level-2:-Iron-Age)
