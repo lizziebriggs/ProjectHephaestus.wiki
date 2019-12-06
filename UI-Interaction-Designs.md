@@ -21,3 +21,5 @@ This slab will control the inventory space, this will be an area where the layer
 
 This will be the only way the player will be able to quit the game, because there will be no pop up menu for the user to quit. The only way a player will be able to back out of the game will be by hitting the quit slab, this will then take the player back to the main menu. 
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Exit.jpg) 
+
+[Clement Smith]
