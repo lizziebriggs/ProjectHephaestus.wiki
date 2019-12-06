@@ -36,9 +36,6 @@ Champion, J (2008) Second World war Bunker in Newlands - geograph.org.uk [online
 
 Trench Warfare - Wikipedia [online] Wikipedia.org Available at: https://en.wikipedia.org/wiki/Trench_warfare
 
-
-References
-
 (JNTO), J. (2019). Mt. Fuji at Shizuoka | Japan National Tourism Organization (JNTO). [online] Japan National Tourism Organization (JNTO). Available at: https://www.jnto.go.jp/ph/spot-activity/chubu/shizuoka/mt-fuji/ [Accessed 6 Dec. 2019].
 
 Cartwright, M. and Cartwright, M. (2019). A Traditional Japanese House. [online] Ancient History Encyclopedia. Available at: https://www.ancient.eu/article/1426/a-traditional-japanese-house/ [Accessed 6 Dec. 2019].
