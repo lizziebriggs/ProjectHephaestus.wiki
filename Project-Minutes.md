@@ -65,5 +65,5 @@
 * Creative Director created all of the wire frames within Photoshop
 
 ## Week 11
-*All members worked to finish and upload individual reports if they need to
-*All members polished all of their parts on the GitHub if they need to  
+* All members worked to finish and upload individual reports if they need to
+* All members polished all of their parts on the GitHub if they need to  
