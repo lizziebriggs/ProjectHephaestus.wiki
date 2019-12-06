@@ -21,3 +21,5 @@ Strange Fire (2017) ‘Craftkeep VR’. Available at: https://uploadvr.com/craft
 VRVisionGroup (2019) Virtual Reality Development. Available at: https://vrvisiongroup.com/virtual-reality-development/.
 
 Wikipedia. (2019). Japense Swordsmithing. Retrieved from https://en.wikipedia.org/wiki/Japanese_swordsmithing
+
+Burcinsarihan. (2006). Katana Image. Retrieved from https://commons.wikimedia.org/wiki/File:Katana_anatomi.png
