@@ -3,6 +3,7 @@
 * [Project Hephaestus](https://github.com/librasaur/ProjectHephaestus/wiki)
 * [The Team](https://github.com/librasaur/ProjectHephaestus/wiki/The-Team)
 * [Project Minutes](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Minutes)
+* [References] (https://github.com/librasaur/ProjectHephaestus/wiki/References)
 ## Planning
 * [Development Planning](https://github.com/librasaur/ProjectHephaestus/wiki/Development-Planning)
 * [Research Overview](https://github.com/librasaur/ProjectHephaestus/wiki/Research-Overview)
