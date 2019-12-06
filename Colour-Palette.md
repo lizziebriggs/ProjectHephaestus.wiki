@@ -38,5 +38,6 @@ Bright Yellow – #FFFFCC<br>
 White – #FFFFFF<br>
 Glowing White – #FFFFFF<br>
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/HeatChart.png)
+(sstought, 2018)
 
 [Jack Denne]
