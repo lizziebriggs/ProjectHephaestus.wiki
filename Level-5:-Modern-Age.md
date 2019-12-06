@@ -6,7 +6,7 @@ This will be about a gunsmith within world war 2. the gunsmith did not necessari
 
 There is an estimation of which the Chinese was the first people to find out the explosive nature off gunpowder back as far as 850 A.D.. Canons and grenades was some of the first weapons that was incorporated with gunpowder, this was shortly followed by the guns such as primitive handheld firearms (Childs, J., 1997).
 
-The tommy gun also known as the Thompson submachine gun, which was made after a long series of guns. This weapon was one of the first portable machine guns (fully automatic). The famous submachine gun was developed too late to be effective in world war 1, the inventor John Thompson put his creation via his company too law enforcement, this didn’t stop criminals also getting their hands on the weapon (History.com, 2019).
+The Tommy gun also known as the Thompson sub machine gun, which was made after a long series of guns. This weapon was one of the first portable machine guns (fully automatic). The famous sub machine gun was developed too late to be effective in world war 1, the inventor John Thompson put his creation via his company too law enforcement, this didn’t stop criminals also getting their hands on the weapon (History.com, 2019).
 
 The raw materials used to create the Thompson machine gun is majority steel with some lighter alloys for the petite flexible parts, such as the springs within the weapon. For the handle it was made using wood more specifically walnut.
 
@@ -20,8 +20,8 @@ There are five main steps too manufacturing a Thompson sub machine gun (Woodward
 
 3. The stock, the stock is made from a sub-contractor who works with wood and he will shape the stock from walnut board and then ship them to the manufacturer.
 
-4. Subassembly, the Thompson submachine gun has a total of 60 and 70 parts. This is broken down to a team of 5 stations who have their own parts of the guns and this is how the gun is mass produced.
+4. Sub assembly, the Thompson sub machine gun has a total of 60 and 70 parts. This is broken down to a team of 5 stations who have their own parts of the guns and this is how the gun is mass produced.
 
-5. Final assembly, just five workers put the gun together after the subassembly. The parts just snap into place at this stage and everything is screwed together leaving the handle too last just before the gun is polished and this is completed before the quality check.
+5. Final assembly, just five workers put the gun together after the sub assembly. The parts just snap into place at this stage and everything is screwed together leaving the handle too last just before the gun is polished and this is completed before the quality check.
 
 [Clement Smith]
