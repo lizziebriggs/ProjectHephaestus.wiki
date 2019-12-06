@@ -19,3 +19,5 @@ sstought, (2018), Simplified Colour chart for forging steel [ONLINE]. Available 
 Strange Fire (2017) ‘Craftkeep VR’. Available at: https://uploadvr.com/craft-keep-vr/.
 
 VRVisionGroup (2019) Virtual Reality Development. Available at: https://vrvisiongroup.com/virtual-reality-development/.
+
+Wikipedia. (2019). Japense Swordsmithing. Retrieved from https://en.wikipedia.org/wiki/Japanese_swordsmithing
