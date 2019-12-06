@@ -11,6 +11,6 @@
 ## Stage 4 Environment
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/franceboard.png)
 ## Stage 5 Environment
-![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/americanboard.png)
+![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Moodboards/amricanboardreal.png)
 
 [Alex Southall]
