@@ -57,7 +57,9 @@
 * All members continued work on their individual reports, specifically the SWOT analysis on the comparative market was started and the LESP issues of the game were considered
 * Technical Director and Lead Engineer began designing mechanics
 *Art Director added Concept art for stage 3
+*Lead Designer made flow charts  
 
 ## Week 10
 * All members work further on their individual reports
 * Technical Director and Lead Engineer finalised the prototype and created video to demonstrate the prototype
+* Creative Director created all of the wire frames within Photoshop
