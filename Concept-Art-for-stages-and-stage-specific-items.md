@@ -37,3 +37,5 @@
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Concept%20Art/America/American%20items.png)
 ## Exit key Design
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Concept%20Art/America/American%20key.png)
+
+[Alex Southall]
