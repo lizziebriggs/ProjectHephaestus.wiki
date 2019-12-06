@@ -35,6 +35,7 @@
 * Created Gantt chart
 * Create list concept requirements
 
+
 ## Week 6
 * Switched from Unreal to Unity and created a project based on Technical Director's decision
 * Used resources to develop player movement and test hand mechanics
@@ -46,6 +47,7 @@
 * Art Director added Target Audience, Art research and Art style, and design sections to GDD.
 * Lead Designer added Colour palette section to GDD.
 * Creative Director added level research, UI Design and Map Blueprints sections to GDD.
+*Art Director added concept art for Anvil, Hammer, Tongs, Storage Box, and Item shop
 
 ## Week 8
 * All members of the team have been focusing on the individual report, specifically the heuristics were started. 
@@ -54,6 +56,7 @@
 ## Week 9
 * All members continued work on their individual reports, specifically the SWOT analysis on the comparative market was started and the LESP issues of the game were considered
 * Technical Director and Lead Engineer began designing mechanics
+*Art Director added Concept art for stage 3
 
 ## Week 10
 * All members work further on their individual reports
