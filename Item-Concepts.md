@@ -18,3 +18,5 @@
 
 # Item Shop
 ![](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Concept%20Art/Items/Item%20shop.png)
+
+[Alex Southall]
