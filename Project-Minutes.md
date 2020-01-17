@@ -67,3 +67,8 @@
 ## Week 11
 * All members worked to finish and upload individual reports if they need to
 * All members polished all of their parts on the GitHub if they need to  
+
+## Week 12
+* Designers have created a UI element within the VR setting, in the form of a slab with writing on it what you can pick up and move around like the hammer within the game. Also they stumbled across a problem and solved it from not being able to walk forwards whilst holding an object.  
+* Artist has starting the first stage of all of the game with basic object models such as a hammer and an anvil. 
+* Engineers have refined the mechanics within the prototype.  
