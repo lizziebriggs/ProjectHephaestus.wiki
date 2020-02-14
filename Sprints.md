@@ -44,6 +44,12 @@ Engineers:
 
 ### Sprint Review:
 
+Designers:
+
+Artist:
+
+Engineer:
+
 ## Sprint 3
 
 Dates: 31/01/20 – 07/02/20
