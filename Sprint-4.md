@@ -9,6 +9,14 @@ Due to an issue with merging documents on the git, designers and engineers will 
 
 
 Artist:
-Finish second stage for Egypt and add textures to all currently finished models.
+Work on second stage for Egypt and add textures to all currently finished models.
 
-Sprint Review - Report on what has been done and how
+Sprint Review - 
+
+Designers and Engineers: Documents were recovered and correctly merged.
+
+Designers: Added basic job board to project.
+
+Engineers: Developed basic prototype portal system to teleport between scenes.
+
+Artist: Continued work on Egyptian stage and added textures to first stage.
