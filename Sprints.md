@@ -1,10 +1,10 @@
-# Sprint 1
+## Sprint 1
 
 Dates: 17/01/20 – 24/01/20
 
 Scrum Master: Clement Smith
 
-Tasks set for the Sprint (Sprint Backlog):
+### Sprint Backlog:
 
 Designers:
 The designers will work on having a menu which will respond to a press of a button, this menu should be able to be moved around by the player.
@@ -15,15 +15,15 @@ All basic models will be created, they will be primitive and at the first stage 
 Engineers:
 Re–familiarising themselves with the project, correcting any problems with the high-fidelity prototype and making into the first stage of the game.
 
-Sprint Review - Report on what has been done and how:
+### Sprint Review:
 
-# Sprint 2
+## Sprint 2
 
 Dates: 24/01/20 – 31/01/20
 
 Scrum Master: Alex Southall
 
-Tasks set for the Sprint (Sprint Backlog):
+### Sprint Backlog:
 
 Designers:
 
@@ -33,15 +33,15 @@ Artist:
 
 Engineers:
 
-Sprint Review - Report on what has been done and how:
+### Sprint Review:
 
-# Sprint 3
+## Sprint 3
 
 Dates: 31/01/20 – 07/02/20
 
 Scrum Master: Lizzie Briggs
 
-Tasks set for the Sprint (Sprint Backlog):
+### Sprint Backlog:
 
 Designers:
 Begin development of the job board mechanic, so the player will be able to see what items they can craft. Sounds will also be sourced to be implemented in future sprints.
@@ -52,34 +52,42 @@ Finish and texture models for the first mesopotamia level and export to be added
 Engineers:
 Begin development on the anvil hammering gauge - the gauge will not be expected to measure the when the hammer hits the objects but must move back and forth, changing colours to match the threshold values of the object being hammered
 
-Sprint Review - Report on what has been done and how:
+### Sprint Review:
 The designers developed a basic version of the job board where the player can grab tasks from the board. Sounds relevant for what has currently been developed for the project were sourced.
 The artist did complete all models for the level, however have not yet been added into the beta development scene.
 The engineers did complete the anvil hammer gauge as expected.
 
-# Sprint 4
+## Sprint 4
 
-Dates: 07/02/20 – 14/02/20
+Dates: 7/02/20 - 14/02/20
 
 Scrum Master: Jack Denne
 
-Tasks set for the Sprint (Sprint Backlog):
+Tasks set for the Sprint (Sprint Backlog)
 
-Designers:
+Designers and Engineers:
+Due to an issue with merging documents on the git, designers and engineers will work together to recover any lost documents to return to the point where they were previously.
 
 Artist:
+Work on second stage for Egypt and add textures to all currently finished models.
 
-Engineers:
+Sprint Review -
 
-Sprint Review - Report on what has been done and how:
+Designers and Engineers: Documents were recovered and correctly merged.
 
-# Sprint 5
+Designers: Added basic job board to project.
+
+Engineers: Developed basic prototype portal system to teleport between scenes.
+
+Artist: Continued work on Egyptian stage and added textures to first stage.
+
+## Sprint 5
 
 Dates: 14/02/20 – 21/02/20
 
 Scrum Master: Ian Barrow
 
-Tasks set for the Sprint (Sprint Backlog):
+### Sprint Backlog:
 
 Designers:
 
@@ -87,15 +95,15 @@ Artist:
 
 Engineers:
 
-Sprint Review - Report on what has been done and how:
+### Sprint Review:
 
-# Sprint 6
+## Sprint 6
 
 Dates: 21/02/20 – 28/02/20
 
 Scrum Master: 
 
-Tasks set for the Sprint (Sprint Backlog):
+### Sprint Backlog:
 
 Designers:
 
@@ -103,15 +111,15 @@ Artist:
 
 Engineers:
 
-Sprint Review - Report on what has been done and how:
+### Sprint Review:
 
-# Sprint 7
+## Sprint 7
 
 Dates: 28/02/20 – 06/03/20
 
 Scrum Master: 
 
-Tasks set for the Sprint (Sprint Backlog):
+### Sprint Backlog:
 
 Designers:
 
@@ -119,15 +127,15 @@ Artist:
 
 Engineers:
 
-Sprint Review - Report on what has been done and how:
+### Sprint Review:
 
-# Sprint 8
+## Sprint 8
 
 Dates: 06/03/20 – 13/03/20
 
 Scrum Master: 
 
-Tasks set for the Sprint (Sprint Backlog):
+### Sprint Backlog:
 
 Designers:
 
@@ -135,4 +143,4 @@ Artist:
 
 Engineers:
 
-Sprint Review - Report on what has been done and how:
+### Sprint Review:
