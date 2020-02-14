@@ -21,7 +21,7 @@ Sprint Review - Report on what has been done and how:
 
 Dates: 24/01/20 – 31/01/20
 
-Scrum Master: 
+Scrum Master: Alex Southall
 
 Tasks set for the Sprint (Sprint Backlog):
 
@@ -39,23 +39,29 @@ Sprint Review - Report on what has been done and how:
 
 Dates: 31/01/20 – 07/02/20
 
-Scrum Master: 
+Scrum Master: Lizzie Briggs
 
 Tasks set for the Sprint (Sprint Backlog):
 
 Designers:
+Begin development of the job board mechanic, so the player will be able to see what items they can craft. Sounds will also be sourced to be implemented in future sprints.
 
 Artist:
+Finish and texture models for the first mesopotamia level and export to be added into the beta development scene
 
 Engineers:
+Begin development on the anvil hammering gauge - the gauge will not be expected to measure the when the hammer hits the objects but must move back and forth, changing colours to match the threshold values of the object being hammered
 
 Sprint Review - Report on what has been done and how:
+The designers developed a basic version of the job board where the player can grab tasks from the board. Sounds relevant for what has currently been developed for the project were sourced.
+The artist did complete all models for the level, however have not yet been added into the beta development scene.
+The engineers did complete the anvil hammer gauge as expected.
 
 # Sprint 4
 
 Dates: 07/02/20 – 14/02/20
 
-Scrum Master: 
+Scrum Master: Jack Denne
 
 Tasks set for the Sprint (Sprint Backlog):
 
@@ -71,7 +77,7 @@ Sprint Review - Report on what has been done and how:
 
 Dates: 14/02/20 – 21/02/20
 
-Scrum Master: 
+Scrum Master: Ian Barrow
 
 Tasks set for the Sprint (Sprint Backlog):
 
