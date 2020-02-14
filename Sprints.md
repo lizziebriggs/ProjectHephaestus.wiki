@@ -17,6 +17,15 @@ Re–familiarising themselves with the project, correcting any problems with the
 
 ### Sprint Review:
 
+Designers: 
+Both the designers completed their task of working out how to use UI in a real-world environment and implementing this to a slab. This slab is also interactable and the player can pick up and move this round as they like. 
+
+Artist: 
+The artist has created five basic models which has been put into the project, they are not textured but they are finished clean models. 
+
+Engineers: 
+The engineers have fixed all the major problems and finished the mechanics for the furnace, putting this on a timer and the material changing appropriately. 
+
 ## Sprint 2
 
 Dates: 24/01/20 – 31/01/20
@@ -53,8 +62,13 @@ Engineers:
 Begin development on the anvil hammering gauge - the gauge will not be expected to measure the when the hammer hits the objects but must move back and forth, changing colours to match the threshold values of the object being hammered
 
 ### Sprint Review:
-The designers developed a basic version of the job board where the player can grab tasks from the board. Sounds relevant for what has currently been developed for the project were sourced.
-The artist did complete all models for the level, however have not yet been added into the beta development scene.
+Designers:
+Developed a basic version of the job board where the player can grab tasks from the board. Sounds relevant for what has currently been developed for the project were sourced.
+
+Artist:
+Completed all models for the level, however have not yet been added into the beta development scene.
+
+Engineers:
 The engineers did complete the anvil hammer gauge as expected.
 
 ## Sprint 4
@@ -97,6 +111,12 @@ Engineers:
 
 ### Sprint Review:
 
+Designers:
+
+Artist:
+
+Engineer:
+
 ## Sprint 6
 
 Dates: 21/02/20 – 28/02/20
@@ -112,6 +132,12 @@ Artist:
 Engineers:
 
 ### Sprint Review:
+
+Designers:
+
+Artist:
+
+Engineer:
 
 ## Sprint 7
 
@@ -129,6 +155,12 @@ Engineers:
 
 ### Sprint Review:
 
+Designers:
+
+Artist:
+
+Engineer:
+
 ## Sprint 8
 
 Dates: 06/03/20 – 13/03/20
@@ -144,3 +176,9 @@ Artist:
 Engineers:
 
 ### Sprint Review:
+
+Designers:
+
+Artist:
+
+Engineer:
