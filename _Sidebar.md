@@ -19,6 +19,7 @@
 * [Feature Set & Mechanics](https://github.com/librasaur/ProjectHephaestus/wiki/Feature-Set-&-Mechanics)
 * [Mechanic Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Designs)
 * [Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Prototype)
+* [Beta Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Hephaestus-Beta-footage)
 * [References](https://github.com/librasaur/ProjectHephaestus/wiki/References)
 ## Production
 * [Map Blueprints and Layout](https://github.com/librasaur/ProjectHephaestus/wiki/Map-Blueprints-and-Layout)
