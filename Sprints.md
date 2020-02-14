@@ -83,7 +83,7 @@ Dates: 7/02/20 - 14/02/20
 
 Scrum Master: Jack Denne
 
-Tasks set for the Sprint (Sprint Backlog)
+### Sprint Backlog:
 
 Designers and Engineers:
 Due to an issue with merging documents on the git, designers and engineers will work together to recover any lost documents to return to the point where they were previously.
@@ -91,7 +91,7 @@ Due to an issue with merging documents on the git, designers and engineers will 
 Artist:
 Work on second stage for Egypt and add textures to all currently finished models.
 
-Sprint Review -
+### Sprint Review:
 
 Designers and Engineers: Documents were recovered and correctly merged.
 
