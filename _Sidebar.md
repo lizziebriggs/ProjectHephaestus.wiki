@@ -18,7 +18,6 @@
 * [Mechanic Brainstorming](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Brainstorming)
 * [Feature Set & Mechanics](https://github.com/librasaur/ProjectHephaestus/wiki/Feature-Set-&-Mechanics)
 * [Mechanic Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Designs)
-* [Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Prototype)
 * [References](https://github.com/librasaur/ProjectHephaestus/wiki/References)
 ## Pre-Production
 * [Map Blueprints and Layout](https://github.com/librasaur/ProjectHephaestus/wiki/Map-Blueprints-and-Layout)
@@ -33,6 +32,7 @@
 * [Stage Concept art and Stage Specific item Concept Art](https://github.com/librasaur/ProjectHephaestus/wiki/Concept-Art-for-stages-and-stage-specific-items)
 * [Model Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Model-Designs)
 * [Sound Design](https://github.com/librasaur/ProjectHephaestus/wiki/Sound-design)
+* [Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Prototype)
 ## Development
 * [Sprints](https://github.com/librasaur/ProjectHephaestus/wiki/Sprints)
 * [Beta Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Hephaestus-Beta-footage)
