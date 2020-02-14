@@ -109,11 +109,11 @@ Scrum Master: Ian Barrow
 
 ### Sprint Backlog:
 
-Designers:
+Designers: Expand job board with tasks that can be selected for completion. Add in item select for forge to allow user to use a single ore type (bronze) and select items they wish to begin crafting.
 
-Artist:
+Artist: Create hub area 3D models. Continue Egypt level assets. Create decorative item for Mesopotamia level that is used to load the level in the hub.
 
-Engineers:
+Engineers: Fix bug with player teleportation. Implement anvil hammering to use gauge bar value to determine item quality.
 
 ### Sprint Review:
 
