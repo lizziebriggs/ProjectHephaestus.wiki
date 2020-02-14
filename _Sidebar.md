@@ -19,9 +19,8 @@
 * [Feature Set & Mechanics](https://github.com/librasaur/ProjectHephaestus/wiki/Feature-Set-&-Mechanics)
 * [Mechanic Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Mechanic-Designs)
 * [Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Prototype)
-* [Beta Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Hephaestus-Beta-footage)
 * [References](https://github.com/librasaur/ProjectHephaestus/wiki/References)
-## Production
+## Pre-Production
 * [Map Blueprints and Layout](https://github.com/librasaur/ProjectHephaestus/wiki/Map-Blueprints-and-Layout)
 * [Storyboards](https://github.com/librasaur/ProjectHephaestus/wiki/Storyboards)
 * [Flowchart](https://github.com/librasaur/ProjectHephaestus/wiki/Flowchart)
@@ -34,5 +33,8 @@
 * [Stage Concept art and Stage Specific item Concept Art](https://github.com/librasaur/ProjectHephaestus/wiki/Concept-Art-for-stages-and-stage-specific-items)
 * [Model Designs](https://github.com/librasaur/ProjectHephaestus/wiki/Model-Designs)
 * [Sound Design](https://github.com/librasaur/ProjectHephaestus/wiki/Sound-design)
+## Development
+* [Sprints](https://github.com/librasaur/ProjectHephaestus/wiki/Sprints)
+* [Beta Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Hephaestus-Beta-footage)
 
 ![Anvil](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Anvil.JPG)
