@@ -115,7 +115,7 @@ Artist: Create hub area 3D models. Continue Egypt level assets. Create decorativ
 
 Engineers: Fix bug with player teleportation. Implement anvil hammering to use gauge bar value to determine item quality.
 
-### Sprint Review:
+### Sprint Review: Designer tasks were not completed. Artist tasks were completed fully. Engineer tasks require further work to fix issues, although the tasks were completed.
 
 Designers:
 
