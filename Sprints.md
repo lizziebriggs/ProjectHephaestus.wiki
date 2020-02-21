@@ -117,25 +117,19 @@ Engineers: Fix bug with player teleportation. Implement anvil hammering to use g
 
 ### Sprint Review: Designer tasks were not completed. Artist tasks were completed fully. Engineer tasks require further work to fix issues, although the tasks were completed.
 
-Designers:
-
-Artist:
-
-Engineer:
-
 ## Sprint 6
 
 Dates: 21/02/20 – 28/02/20
 
-Scrum Master: 
+Scrum Master: Clement Smith
 
 ### Sprint Backlog:
 
-Designers:
+Designers: The design team will work on starting a function to let the user choose which item they want to create through the furnace as a new additional feature. The design team will also be changing and completing the job board to correctly implement the new feature.  
 
-Artist:
+Artist: The artist will complete and texture Egypt stage whilst also creating some objects to be made within the Egypt level for example a heart scarab, pharaoh mask and amulet. The artist will also texture the hub area this will be the completion of the hub space.    
 
-Engineers:
+Engineers: 
 
 ### Sprint Review:
 
