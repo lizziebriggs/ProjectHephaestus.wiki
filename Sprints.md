@@ -34,13 +34,14 @@ Scrum Master: Alex Southall
 
 ### Sprint Backlog:
 
-Designers:
+Designers: 
+Designers will refine the button pressing. As well as create a laser point for clicking onto assets.
 
+Artist: 
+Designers will refine the button pressing. As well as create a laser point for clicking onto assets.
 
-Artist:
-
-
-Engineers:
+Engineers: 
+Adding visual elements to the furnace when smelting. They will tweak the hitting objects on an anvil mechanic.
 
 ### Sprint Review:
 
