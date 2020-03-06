@@ -38,18 +38,18 @@ Designers:
 Designers will refine the button pressing. As well as create a laser point for clicking onto assets.
 
 Artist: 
-Designers will refine the button pressing. As well as create a laser point for clicking onto assets.
+Artist will create the model for the first Mesopotamia stage
 
 Engineers: 
 Adding visual elements to the furnace when smelting. They will tweak the hitting objects on an anvil mechanic.
 
 ### Sprint Review:
 
-Designers:
+Designers: Designer created both a laser pointer and button press
 
-Artist:
+Artist: The first stage was created and exported, with textures
 
-Engineer:
+Engineer: Engineers added visual elements and improved the anvil hitting mechanic slightly
 
 ## Sprint 3
 
