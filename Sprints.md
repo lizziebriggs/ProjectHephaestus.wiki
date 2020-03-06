@@ -138,29 +138,29 @@ Designers:
 
 Artist:
 
-Engineer:
+Engineer: 
 
 ## Sprint 7
 
 Dates: 28/02/20 – 06/03/20
 
-Scrum Master: 
+Scrum Master: Alexander Southall
 
 ### Sprint Backlog:
 
-Designers:
+Designers: Create working button on job slabs, tweakable speed and rotation for player, and particle effects
 
-Artist:
+Artist: Create different textures for craftable items depending on their quality
 
-Engineers:
+Engineers: Tweak anvil to make sure the right quality of item comes out once an item is created
 
 ### Sprint Review:
 
-Designers:
+Designers: Completed particle system, Created UI menu features.
 
-Artist:
+Artist:Four different item qualities were create
 
-Engineer:
+Engineer: Anvil now produces the correct quality item depending on how it is hit, also completed button for designers.
 
 ## Sprint 8
 
@@ -168,13 +168,13 @@ Dates: 06/03/20 – 13/03/20
 
 Scrum Master: 
 
-### Sprint Backlog:
+### Sprint Backlog:Alexander Southall
 
 Designers:
 
-Artist:
+Artist:Finish textures for both egypt and Mesopotamia stages as well as add Particles and lighting to both.
 
-Engineers:
+Engineers: Create mechanic to allow Furnace to use fuel and only operate whilst fuel is being used
 
 ### Sprint Review:
 
