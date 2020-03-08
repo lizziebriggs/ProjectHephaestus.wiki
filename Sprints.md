@@ -61,7 +61,7 @@ Scrum Master: Lizzie Briggs
 ### Sprint Backlog:
 
 Designers:
-~~Begin development of the job board mechanic, so the player will be able to see what items they can craft.~~Continue previous week tasks, additionally Sounds will also be sourced to be implemented in future sprints.
+~~Begin development of the job board mechanic, so the player will be able to see what items they can craft.~~ Continue previous week tasks, additionally Sounds will also be sourced to be implemented in future sprints.
 
 Artist:
 Finish and texture models for the first mesopotamia level and export to be added into the beta development scene
@@ -71,7 +71,7 @@ Begin development on the anvil hammering gauge - the gauge will not be expected 
 
 ### Sprint Review:
 Designers:
-~~Developed a basic version of the job board where the player can grab tasks from the board.~~Previous week tasks not completed. Sounds relevant for what has currently been developed for the project were sourced.
+~~Developed a basic version of the job board where the player can grab tasks from the board.~~ Previous week tasks not completed. Sounds relevant for what has currently been developed for the project were sourced.
 
 Artist:
 Completed all models for the level, however have not yet been added into the beta development scene.
@@ -111,15 +111,17 @@ Scrum Master: Ian Barrow
 
 ### Sprint Backlog:
 
-Designers: ~~Expand job board with tasks that can be selected for completion.~~Complete previous weeks tasks. Add in item select for forge to allow user to use a single ore type (bronze) and select items they wish to begin crafting.
+Designers: ~~Expand job board with tasks that can be selected for completion.~~ Complete previous weeks tasks. Add in item select for forge to allow user to use a single ore type (bronze) and select items they wish to begin crafting.
 
 Artist: Create hub area 3D models. Continue Egypt level assets. Create decorative item for Mesopotamia level that is used to load the level in the hub.
 
 Engineers: Fix bug with player teleportation. Implement anvil hammering to use gauge bar value to determine item quality.
 
 ### Sprint Review: 
-Designer tasks were not completed. 
+Designer tasks were not completed.
+ 
 Artist tasks were completed fully. 
+
 Engineer tasks require further work to fix issues, although the tasks were completed.
 
 ## Sprint 6
@@ -130,7 +132,7 @@ Scrum Master: Clement Smith
 
 ### Sprint Backlog:
 
-Designers: ~~The design team will work on starting a function to let the user choose which item they want to create through the furnace as a new additional feature. The design team will also be changing and completing the job board to correctly implement the new feature.~~Continue previous week tasks  
+Designers: ~~The design team will work on starting a function to let the user choose which item they want to create through the furnace as a new additional feature. The design team will also be changing and completing the job board to correctly implement the new feature.~~ Continue previous week tasks  
 
 Artist: The artist will complete and texture Egypt stage whilst also creating some objects to be made within the Egypt level for example a heart scarab, pharaoh mask and amulet. The artist will also texture the hub area this will be the completion of the hub space.    
 
