@@ -166,7 +166,7 @@ Designers: Completed particle system, Created UI menu features.
 
 Artist:Four different item qualities were create
 
-Engineer: Anvil now produces the correct quality item depending on how it is hit, also completed button for designers.
+Engineer: Anvil now produces the correct quality item depending on how it is hit, also completed previous tasks for designers.
 
 ## Sprint 8
 
