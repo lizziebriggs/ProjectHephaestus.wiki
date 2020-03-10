@@ -6,6 +6,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Used Oculus assets to implement player controls
 * Player can grab interactable objects
 * VR controllers mapped so player can move with left joystick and turn with right joystick
+* Player collider does not obstruct movement when holding objects
 
 [Lizzie Briggs]
 
