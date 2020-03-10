@@ -6,6 +6,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Used Oculus assets to implement player controls
 * Player can grab interactable objects
 * VR controllers mapped so player can move with left joystick and turn with right joystick
+
 [Lizzie Briggs]
 
 ### Anvil
@@ -21,6 +22,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Forward designing implemented so extension of item creation will be possible
 ** E.g. item to be smelted and hammered multiple times to produce final item
 * Assigns rewards for final item when deposited by player
+
 [Ian Barrow and Lizzie Briggs]
 
 ### Furnace
@@ -32,6 +34,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
   * Furnace creates selected item which can be hammered into the desired item
 * Temperature at which the item is smelted affects the quality grading of the final item
 * Particle effects for fire when the furnace has fuel and smoke particles appear for short time when item has smelted
+
 [Ian Barrow and Lizzie Briggs]
 
 ### Level Portals
@@ -41,6 +44,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Level scene loads in as additional to hub area scene, creating smooth transition into level areas
 * Portals transform position to the exit portal
 * If item removed or replaced on podium, scene is unloaded/replaced
+
 [Ian Barrow]
 
 ### Job selection
@@ -48,6 +52,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Finger interaction activates selected job based on button
 * Item deposit requires to match current job
 * Reward dependant on item quality giving percent of job reward
+
 [Ian Barrow]
 
 ## Designers
