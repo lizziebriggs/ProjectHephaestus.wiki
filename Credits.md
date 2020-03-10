@@ -6,6 +6,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Used Oculus assets to implement player controls
 * Player can grab interactable objects
 * VR controllers mapped so player can move with left joystick and turn with right joystick
+[Lizzie Briggs]
 
 ### Anvil
 * Hold hammerable items
@@ -20,16 +21,18 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Forward designing implemented so extension of item creation will be possible
 ** E.g. item to be smelted and hammered multiple times to produce final item
 * Assigns rewards for final item when deposited by player
+[Ian Barrow and Lizzie Briggs]
 
 ### Furnace
 * Takes in fuel and registers temperature dependant on amount and speed at which fuel is added
 * Displays amount of fuel remaining as a gauge and current temperature of the furnace
 * Furnace only smelts item when it has enough fuel
-** Text displays remaining smelting time, an displays "Out of Fuel" message when fuel is used up
+  * Text displays remaining smelting time, an displays "Out of Fuel" message when fuel is used up
 * Player selects item of which the furnace must produce
-** Furnace creates selected item which can be hammered into the desired item
+  * Furnace creates selected item which can be hammered into the desired item
 * Temperature at which the item is smelted affects the quality grading of the final item
 * Particle effects for fire when the furnace has fuel and smoke particles appear for short time when item has smelted
+[Ian Barrow and Lizzie Briggs]
 
 ### Level Portals
 * Portals set up to be correctly positioned corresponding with level entrance.
@@ -38,9 +41,15 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Level scene loads in as additional to hub area scene, creating smooth transition into level areas
 * Portals transform position to the exit portal
 * If item removed or replaced on podium, scene is unloaded/replaced
+[Ian Barrow]
 
 ### Job selection
 * Job board contains grabbable jobs, with job information required for player
 * Finger interaction activates selected job based on button
 * Item deposit requires to match current job
 * Reward dependant on item quality giving percent of job reward
+[Ian Barrow]
+
+## Designers
+
+## Artist
