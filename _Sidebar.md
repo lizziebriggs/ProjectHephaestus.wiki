@@ -36,5 +36,6 @@
 ## Development
 * [Sprints](https://github.com/librasaur/ProjectHephaestus/wiki/Sprints)
 * [Beta Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Hephaestus-Beta-footage)
+* [Credits](https://github.com/librasaur/ProjectHephaestus/wiki/Credits)
 
 ![Anvil](https://github.com/librasaur/ProjectHephaestus/blob/art/images/Images/Anvil.JPG)
