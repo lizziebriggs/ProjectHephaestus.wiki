@@ -56,6 +56,16 @@ Here is laid out the exact details of what was achieved and can be found in the 
 
 [Ian Barrow]
 
+### Item Rewards
+* Final item box registers item put once completed
+  * Different particle effects triggered dependant on quality grade of item
+* Points from final item displayed onto UI
+* Checks if all jobs for the level is completed - if so spawns key for next level
+  * Key is projected out of final item box
+* Player's wrist menu is updated to display new score
+
+[Lizzie Briggs]
+
 ## Designers
 
 ## Artist
