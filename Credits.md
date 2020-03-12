@@ -75,16 +75,16 @@ Here is laid out the exact details of what was achieved and can be found in the 
 [Clement Smith]
 
 ### Particles
-*Made anvil particles smaller so they do not splash in users face.
-*Fixed smoke particle so that it floated out through the roof of furnace.
-*Fixed fire particle so that it did not float through the furnace model, made it so that it spits out flames from the front of furnace.
-*Created fire particle that was later changed to a magical fire particle, that changes colour gradually from blue to purple throughout the particles lifetime.
-*Created a magical dust particle that rains down from the roof in the hub.
-*Created a coin particle effect that has four different versions depending on the quality of the item that is put in. Coin asset created by [Clement Smith].
-*Created a flame flickering particle for the Egyptian level that is on top of the candles.
+* Made anvil particles smaller so they do not splash in users face.
+* Fixed smoke particle so that it floated out through the roof of furnace.
+* Fixed fire particle so that it did not float through the furnace model, made it so that it spits out flames from the front of furnace.
+* Created fire particle that was later changed to a magical fire particle, that changes colour gradually from blue to purple throughout the particles lifetime.
+* Created a magical dust particle that rains down from the roof in the hub.
+* Created a coin particle effect that has four different versions depending on the quality of the item that is put in. Coin asset created by [Clement Smith].
+* Created a flame flickering particle for the Egyptian level that is on top of the candles.
 [Jack Denne]
 
-*Created a level loader particle that changes colour depending on the level that is loaded.
+* Created a level loader particle that changes colour depending on the level that is loaded.
 
 [Clement Smith]
 
@@ -100,17 +100,18 @@ Here is laid out the exact details of what was achieved and can be found in the 
 Egypt ambience sound sourced, edited by cutting and making it smooth on a loop to continuously play throughout the level. Also implemented.
 
 ### Lighting
-*Added purple light effect that emits from the magical flame particles.
-*Added orange light that emits from the furnace flames.
-*Added small point lights in the Mesopotamia level that allows the player to be able to see all objects, but still allows shadows from the directional light in the scene.
-*Added larger point light in the Egyptian level so that the inside of the room is lit up.
-*Added blue HUB light that compliments the magical flames, allowing the player to be able to see items in the HUB room more clearly.
+* Added purple light effect that emits from the magical flame particles.
+* Added orange light that emits from the furnace flames.
+* Added small point lights in the Mesopotamia level that allows the player to be able to see all objects, but still allows shadows from the directional light in the scene.
+* Added larger point light in the Egyptian level so that the inside of the room is lit up.
+* Added blue HUB light that compliments the magical flames, allowing the player to be able to see items in the HUB room more clearly.
 
 [Jack Denne]
 
-*Added cream light that turns on when the portal is activated, providing a glowing effect from the protal.
+* Added cream light that turns on when the portal is activated, providing a glowing effect from the protal.
 
 [Clement Smith]
+
 ### Player Menu
 * Implemented UI Helpers prefab from oculus that can be used to interact with UI elements in VR.
 * Created button on the players wrist that can be clicked to open a menu.
@@ -120,7 +121,7 @@ Egypt ambience sound sourced, edited by cutting and making it smooth on a loop t
 
 [Jack Denne]
 
-*Designed buttons assets for the player menu, including the settings, the score, the quit and the resume.
+* Designed buttons assets for the player menu, including the settings, the score, the quit and the resume.
 
 [Clement Smith]
 
