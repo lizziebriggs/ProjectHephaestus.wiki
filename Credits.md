@@ -70,8 +70,10 @@ Here is laid out the exact details of what was achieved and can be found in the 
 
 ### Virtual Reality Controls
 * Helped implement initial oculus player controller that can move around
+
 [Jack Denne]
 * Helped fix issue with player not being able to walk while holding an object due to collider size
+
 [Clement Smith]
 
 ### Particles
