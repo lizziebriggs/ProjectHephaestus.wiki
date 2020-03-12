@@ -150,6 +150,17 @@ Egypt ambience sound sourced, edited by cutting and making it smooth on a loop t
 [Jack Denne]
 
 ### Level Design
+* Placed Mesopotamia updated level into final scene
+* Placed Mesopotamia Pots, Runes and Dice into scene, moved placement of furnace and also added a table for the fuel and another table for the materials
+* Placed Furnace, anvil and Job board stations into Mesopotamia level, corresponding to level design ideas
+* Added out of order stations that will be used in future development of the level
+* Added Egyptian level into final scene
+* Added Egyptian Anubis, Jackal, Candles and Sarcophagus into scene
+* Placed Furnace, anvil and Job board stations into Egyptian level, corresponding to level design ideas
+* Added Invisible walls to the HUB area and the Mesopotamia level so that the player is more limited to the areas that they can access, along with not being able to lose items by throwing them out of the map
+
+[Jack Denne and Clement Smith]
+
 
 
 
