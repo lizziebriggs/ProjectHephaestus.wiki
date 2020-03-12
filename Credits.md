@@ -141,6 +141,12 @@ Egypt ambience sound sourced, edited by cutting and making it smooth on a loop t
 * Created custom fuel gauge on the furnace for the Egypt level. 
 * Created coin asset to be used within the item completion particle effect. 
 
+[Clement Smith]
+
+* Helped influence final design choices
+
+[Jack Denne]
+
 ### Level Design
 
 
