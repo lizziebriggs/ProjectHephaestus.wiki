@@ -135,15 +135,15 @@ Designers: The design team will work on starting a function to let the user choo
 
 Artist: The artist will complete and texture Egypt stage whilst also creating some objects to be made within the Egypt level for example a heart scarab, pharaoh mask and amulet. The artist will also texture the hub area this will be the completion of the hub space.    
 
-Engineers: 
+Engineers: Engineers continued work from previous week and refined all mechanics.   
 
 ### Sprint Review:
 
 Designers: Continued working on active job board mechanic, could not complete task without engineers creating scripts that allowed for a job to be active while all of the others were not active. Next week focus is on creating a player menu and also UI elements for other mechanics in the game.
 
-Artist:
+Artist: Artist finished all tasks apart from some texturing he will do in next week. 
 
-Engineer: 
+Engineer: Tasks were all completed.  
 
 ## Sprint 7
 
