@@ -68,4 +68,50 @@ Here is laid out the exact details of what was achieved and can be found in the 
 
 ## Designers
 
+### Virtual Reality Controls
+* Helped implement initial oculus player controller that can move around
+[Jack Denne]
+* Helped fix issue with player not being able to walk while holding an object due to collider size
+[Clement Smith]
+
+### Particles
+
+
+### Audio
+* Walking sound sourced, edited by cutting parts and implemented. 
+* Coin reward sound sourced, edited by cutting sound and cloning to lap each other for a better noise also implemented.
+* Hammer hitting sound sourced, edited but cutting a long clip down to get the perfect hit and implemented.
+* Furnace fire sound sourced, edited by cutting down so it can be looped and sound natural and implemented.
+* Furnace smoke sound sourced, edited by making it quite so if doesn't overpower the fire and implemented.
+* Furnace ding sound sourced, edited by cutting down so there is a loud and singular ding to get the players attention and implemented.
+* Hub ambience sound sourced, edited by cutting and making it smooth on a loop to continuously play throughout the game. Also implemented.
+* Mesopotamia ambience sound sourced, edited by cutting and making it smooth on a loop to continuously play throughout the level. Also implemented. 
+Egypt ambience sound sourced, edited by cutting and making it smooth on a loop to continuously play throughout the level. Also implemented.
+
+### Lighting
+
+
+### Player Menu
+
+
+### World UI Elements
+
+* Created anvil hit timing bar for Mesopotamia level.
+* Created anvil hit timing bar for Egypt level.
+* Created UI for the additional points to display when completing a task.
+* Created a UI image for the jobs in Mesopotamia so it makes them more relevant for the period and so it is appealing to look at.  
+* Created a UI image for the jobs in Egypt so it makes them more relevant for the period and so it is appealing to look at.
+* Created buttons for the four custom objects which display above the furnace. 
+* Sourced and implemented font to furnace and point system, also fixing the blurriness.
+* Created custom fuel gauge on the furnace for the Mesopotamia level. 
+* Created custom fuel gauge on the furnace for the Egypt level. 
+* Created coin asset to be used within the item completion particle effect. 
+
+### Level Design
+
+
+
+
+### 
+
 ## Artist
