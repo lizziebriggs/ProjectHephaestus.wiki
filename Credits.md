@@ -82,6 +82,7 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Created a magical dust particle that rains down from the roof in the hub.
 * Created a coin particle effect that has four different versions depending on the quality of the item that is put in. Coin asset created by [Clement Smith].
 * Created a flame flickering particle for the Egyptian level that is on top of the candles.
+
 [Jack Denne]
 
 * Created a level loader particle that changes colour depending on the level that is loaded.
@@ -98,6 +99,8 @@ Here is laid out the exact details of what was achieved and can be found in the 
 * Hub ambience sound sourced, edited by cutting and making it smooth on a loop to continuously play throughout the game. Also implemented.
 * Mesopotamia ambience sound sourced, edited by cutting and making it smooth on a loop to continuously play throughout the level. Also implemented. 
 Egypt ambience sound sourced, edited by cutting and making it smooth on a loop to continuously play throughout the level. Also implemented.
+
+[Clement Smith]
 
 ### Lighting
 * Added purple light effect that emits from the magical flame particles.
