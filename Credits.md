@@ -169,22 +169,22 @@ Egypt ambience sound sourced, edited by cutting and making it smooth on a loop t
 
 ## Artist
 ##Models and Textures
-*Created Concept art for every stage and item used
-*Modelled and texture first version of mespotamia stage
-*resized and retextered Mespotamia stage
-*Fixed holes in the Mesopotamia stage
-*Modelled and textured the Anvil
-*Modelled and textured the Hammer
-*Fixed the Hammer from breaking apart
-*Modelled and textured The Storage Box
-*Modelled and Textured the Grindstone
-*Modelled and textured the Job Board
-*Modelled and textured Mesopotamia Decoration (Pots, runes, sun dials
-*Created Five versions of craftable seal
-*Added a sky box to the mesopotamia stage
-*Modelled and textured Egypt stage
-*Modelled and Textured Egypt Decoration (Candles, Anubis statue, Anubis Dog, Sarcophagus)
-*Modelled and textured Hub Room
-*Modelled and textured Big Dice
-*Exported every model into unity
-*Created 28 textures
+* Created Concept art for every stage and item used
+* Modelled and texture first version of mespotamia stage
+* Resized and retextered Mespotamia stage
+* Fixed holes in the Mesopotamia stage
+* Modelled and textured the Anvil
+* Modelled and textured the Hammer
+* Fixed the Hammer from breaking apart
+* Modelled and textured The Storage Box
+* Modelled and Textured the Grindstone
+* Modelled and textured the Job Board
+* Modelled and textured Mesopotamia Decoration (Pots, runes, sun dials
+* Created Five versions of craftable seal
+* Added a sky box to the mesopotamia stage
+* Modelled and textured Egypt stage
+* Modelled and Textured Egypt Decoration (Candles, Anubis statue, Anubis Dog, Sarcophagus)
+* Modelled and textured Hub Room
+* Modelled and textured Big Dice
+* Exported every model into unity
+* Created 28 textures
