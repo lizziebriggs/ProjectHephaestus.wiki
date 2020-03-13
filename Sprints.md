@@ -41,7 +41,7 @@ The designers will refine the button pressing. As well as create a laser point f
 The artist will create the model for the first Mesopotamia stage.
 
 **Engineers:**
-The engineers will add visual elements to the furnace when smelting and will adjust the hammering mechanic on the anvil to register hits.
+The engineers will add visual elements to the furnace when smelting and will adjust the hammering mechanic on the anvil to register hits. The Technical Director also implemented particle effects so that fire appears when an item is smelting and smoke appears once an item is smelted
 
 ### Sprint Review:
 
