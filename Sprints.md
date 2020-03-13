@@ -217,7 +217,7 @@ Create mechanic to allow Furnace to use fuel and only operate whilst fuel is bei
 Finished all tasks assigned. Created a new magical fire particle effect using the previous fire as a base, changed a fire particle to a magical dust particle effect. Created a particle effect that activates when a level is loaded and changes colour to be relevant to the level era. Created a blue tinted light to light up the HUB Room. Added invisible walls to the HUB room so the player can not fall down in the pit. Added artists assets to the Mesopotamia level and placed them in the scenery that can be interacted with by the player. Added Egyptian level assets and placed everything in the level. Added scenery in the Egyptian level and created a flame particle for the candles. Added natural faint light in the room. Changed UI elements to match the Egyptian theme. Added sounds and background music to all levels, with the sounds music being relevant to the level that has been loaded. Sounds of coins were sourced and implemented, along with improved footsteps and Egyptian music.  
 
 **Artist:**
-
+Artist fully impletented each model, fixed topology error in Mespotamia, as well as added model for the three fuel sizes and a table workstation
 
 **Engineers:**
 The engineers completed a fully functioning furnace mechanic. The furnace now registers fuel which means that items will only smelt when there is fuel present in the furnace. Different sizes of fuel also effect the temperature of the furnace, and further development was done so that the temperature at which an item is smelted will effect the quality of the final item once hammered.
