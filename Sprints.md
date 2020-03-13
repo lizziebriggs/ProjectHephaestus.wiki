@@ -69,7 +69,7 @@ Begin development of the job board mechanic, so the player will be able to see w
 Finish and texture models for the first mesopotamia level and export to be added into the beta development scene
 
 **Engineers:**
-Begin development on the anvil hammering gauge - the gauge will not be expected to measure the when the hammer hits the objects but must move back and forth, changing colours to match the threshold values of the object being hammered
+Begin development on the anvil hammering gauge - the gauge will not be expected to measure force when the hammer hits the objects but must move back and forth, changing colours to match the threshold values of the object being hammered. This will require the player to hit at accurate timings.
 
 ### Sprint Review:
 
@@ -80,7 +80,7 @@ Basic Job slabs were made that could be grabbed by the player to see information
 Completed all models for the level, however have not yet been added into the beta development scene.
 
 **Engineers:**
-The engineers developed an hammering gauge that appears when a malleable material is place on the anvil, and moves up and down displaying the different thresholds at which the item placed on the anvil must be hit by changing colours as it moves up and down. The gauge was also made to work so that items can have different amounts of thresholds.
+The engineers developed a hammering gauge that appears when a malleable material is place on the anvil, and moves up and down displaying the different thresholds at which the item placed on the anvil must be hit by changing colours as it moves up and down. The gauge was also made to work so that items can have different amounts of thresholds.
 
 ## Sprint 4
 
@@ -153,7 +153,7 @@ The design team will work on starting a function to let the user choose which it
 The artist will complete and texture Egypt stage whilst also creating some objects to be made within the Egypt level for example a heart scarab, pharaoh mask and amulet. The artist will also texture the hub area this will be the completion of the hub space.    
 
 **Engineers:**
-The engineers will continue working on refining the anvil mechanic so that the correct final points of the item is calculated
+The engineers will continue working on refining the anvil mechanic so that the correct final points of the item is calculated.
 
 ### Sprint Review:
 
@@ -164,7 +164,7 @@ Continued working on active job board mechanic, could not complete task without 
 Artist finished all tasks apart from some texturing he will do in next week. 
 
 **Engineer:**
-The engineers completed the task of calculating the final points of the item once hammered. The engineers also conducted a white-box test to assert calculations work as expected - all tests passed.
+The engineers completed the task of calculating the final points of the item once hammered. Points are calculated based on hit timing from the gauge thresholds. The engineers also conducted a white-box test to assert calculations work as expected - all tests passed.
 
 ## Sprint 7
 
@@ -192,7 +192,7 @@ Finished player UI that can be accessed through a wrist button. Allows player to
 Four different item qualities were create
 
 **Engineers:**
-The engineers achieved their task so that the correct quality item is produced depending on the thresholds in which the item is hammered. The Lead Engineer also completed the job board mechanic which was due to be completed by the Designers by last sprint.
+The engineers achieved their task so that the correct quality item is produced depending on the thresholds in which the item is hammered. The mechanic has been worked in a way that allows the designers to customise possible outputs without running into errors. The Lead Engineer also completed the job board mechanic which was due to be completed by the Designers by last sprint.
 
 ## Sprint 8
 
@@ -221,4 +221,4 @@ Finished all tasks assigned. Created a new magical fire particle effect using th
 
 **Engineers:**
 The engineers completed a fully functioning furnace mechanic. The furnace now registers fuel which means that items will only smelt when there is fuel present in the furnace. Different sizes of fuel also effect the temperature of the furnace, and further development was done so that the temperature at which an item is smelted will effect the quality of the final item once hammered.
-The Technical Director also worked on item rewards so that when the final item is put into the finished item box, the correct particle effect based on the quality of the item is triggered, and if all job tasks for the current level are completed, the key for the next level is produced. The player's score is also updated to display on their watch menu.
+The Technical Director also worked on item rewards so that when the final item is put into the finished item box, the correct particle effect based on the quality of the item is triggered, and if all job tasks for the current level are completed, the key for the next level is produced. The player's score is also updated to display on their watch menu and the corresponding reward for the item (percentage of total reward based on item quality) displays on deposit.
