@@ -161,14 +161,9 @@ Egypt ambience sound sourced, edited by cutting and making it smooth on a loop t
 
 [Jack Denne and Clement Smith]
 
-
-
-
-
-### 
-
 ## Artist
-## Models and Textures
+
+# Models and Textures
 * Created Concept art for every stage and item used
 * Modelled and texture first version of mespotamia stage
 * Resized and retextered Mespotamia stage
