@@ -36,6 +36,7 @@
 ## Development
 * [Sprints](https://github.com/librasaur/ProjectHephaestus/wiki/Sprints)
 * [Beta Prototype](https://github.com/librasaur/ProjectHephaestus/wiki/Project-Hephaestus-Beta-footage)
+* [White-Box Testing](https://github.com/librasaur/ProjectHephaestus/wiki/Hammering-Gauge-White-Box-Test)
 * [Submission Footage](https://github.com/librasaur/ProjectHephaestus/wiki/Final-submission-footage)
 * [Credits](https://github.com/librasaur/ProjectHephaestus/wiki/Credits)
 
