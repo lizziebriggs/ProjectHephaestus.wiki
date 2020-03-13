@@ -80,18 +80,53 @@
 ## Term 2
 
 ### Week 1
+* All members re-familiarised themselves with the project
+* Designers created objects that can be picked up and moved around by the player
+* The artist started created models for the first level
+* Engineers refined the grabbing mechanic and began implementing the furnace mechanic
 
 ### Week 2
+* The designers decided to look into implementing UI into a virtual reality game to develop the job board mechanic
+* The artist continued to work on models for the Mesopotamia level
+* The engineers continued on developing the furnace mechanic
+* Lead Engineer improved grabbing mechanic by creating a laser to show grabbable objects
 
 ### Week 3
+* The designers continued working on the job board mechanic
+* Creative Director sourced sounds to be implemented into the game later
+* Art Director continued finishing models for the Mesopotamia level
+* The engineers began developing the hammering mechanic
 
 ### Week 4
+* GitHub merging issues caused problems with the project meaning the loss of some data
+* Engineers and designers recovered the project to the point it was previously - no work was lost or damaged
+* Designers continued implementing the job board mechanic
+* Artist began working on models for the Egyptian level
+* Lead Engineer began implementing portal system for level transitions
 
 ### Week 5
+* The designers continued working on the job board mechanic
+* The artist started creating assets for the hub area and continued creating models for the Egypt level
+* The Lead Engineer fixed a bug in the portal system
+* Engineers also continued further implemented on the hammering mechanic
 
 ### Week 6
+* The Lead Engineer helped the designers on implementing the job board mechanic
+* The artist finished models to be textured for the Egypt stage as well as started to create models for the craftable items for the Egypt stage
+* The engineers finished work on the hammering mechanic and carried out a test to test the mechanic
 
 ### Week 7
+* Designers created UI menu attached to a button on the player's wrist and adjusted the particles effects for the furnace, anvil and job completion
+* Designers also worked on UI design for the Mesopotamia level and laying out models in the Mesopotamia levels
+* Artist created models for different quality models
+* Engineers completed anvil mechanic to output right quality item
+* Lead Engineer completed job board mechanic implementation
 
 ### Week 8
-
+* The designers added final particle effects for the hub area and finished lighting design for both levels
+* The designers also added in sound sourced from Week 3 as well new sounds relevant to the levels
+* The artist fixed issues with remaining models and added all new models into the project
+* The artist also created models for the fuel
+* The engineers fully completed the furnace mechanic
+* The Technical Director completed item reward mechanics so the player can complete the level and get rewards
+* All team members worked on their slides for the presentation submission and completed their peer reviews
